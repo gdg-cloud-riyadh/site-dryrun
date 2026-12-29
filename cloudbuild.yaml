@@ -28,6 +28,12 @@ steps:
       - --service-account=site-runtime@$PROJECT_ID.iam.gserviceaccount.com
       - --allow-unauthenticated
       - --max-instances=2
+  # PR previews deploy with --no-traffic, which pins traffic to one revision.
+  # Without this step a merge deploys a new revision that gets no traffic.
+  - id: traffic
+    name: gcr.io/google.com/cloudsdktool/cloud-sdk:slim
+    entrypoint: gcloud
+    args: ["run", "services", "update-traffic", "${_SERVICE}", "--to-latest", "--region=${_REGION}"]
 images:
   - ${_REGION}-docker.pkg.dev/$PROJECT_ID/${_REPO}/site:${_TAG}
 options:
