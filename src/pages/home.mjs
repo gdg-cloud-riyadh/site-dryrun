@@ -19,6 +19,7 @@ export default {
 </section>`
       : "";
     return `<p class="lead">${esc(site.tagline)}</p>
-${nextHtml}`;
+${nextHtml}
+<p><a href="/calendar/">View the full 2027 calendar</a></p>`;
   },
 };
