@@ -20,7 +20,7 @@ permissions:
 
 env:
   REGION: me-central1
-  SERVICE: gdg-cloud-riyadh-site
+  SERVICE: gdg-cloud-riyadh-site-dryrun
 
 jobs:
   cloud-build:

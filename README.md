@@ -1,4 +1,4 @@
-# GDG Cloud Riyadh site
+# GDG Cloud Riyadh site (DRY RUN copy)
 
 The chapter site: static pages built from JSON in `data/`, served by a small Node server on Cloud Run.
 No dependencies, Node 22 or later.
@@ -39,3 +39,5 @@ Protect `main` in GitHub: require a pull request, and require the `cloud-build` 
 - `data/past-events.json`: sessions so far. Add slide and recording links as they're published.
 - `data/talk-bank.json`: topics we want speakers for.
 - `data/chapters.json`: Saudi GDG chapters, from public gdg.community.dev data (17 Dec 2026).
+
+> Dry-run copy of gdg-cloud-riyadh/site for rehearsing the live demo. Deploys to the separate Cloud Run service gdg-cloud-riyadh-site-dryrun.

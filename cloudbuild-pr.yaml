@@ -5,7 +5,7 @@
 substitutions:
   _REGION: me-central1
   _REPO: site
-  _SERVICE: gdg-cloud-riyadh-site
+  _SERVICE: gdg-cloud-riyadh-site-dryrun
   _PR_NUMBER: "0"
   _TAG: dev
 steps:
