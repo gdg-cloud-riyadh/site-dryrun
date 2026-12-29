@@ -11,6 +11,23 @@
   --link: #1a73e8;
 }
 
+@media (prefers-color-scheme: dark) {
+  :root {
+    --blue: #8ab4f8;
+    --red: #f28b82;
+    --yellow: #fdd663;
+    --green: #81c995;
+    --text: #e8eaed;
+    --muted: #9aa0a6;
+    --bg: #202124;
+    --surface: #292a2d;
+    --border: #3c4043;
+    --link: #8ab4f8;
+  }
+}
+
+html { color-scheme: light dark; }
+
 * { box-sizing: border-box; }
 
 body {
