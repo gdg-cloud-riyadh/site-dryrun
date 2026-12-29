@@ -78,7 +78,8 @@ h1 { font-size: 2rem; margin: 0 0 1rem; }
   padding: 0;
 }
 
-.event-list .card {
+.event-list .card,
+.event-item {
   margin: 1rem 0;
 }
 
@@ -86,6 +87,10 @@ h1 { font-size: 2rem; margin: 0 0 1rem; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.event-card .event-meta {
   justify-content: space-between;
   gap: 0.5rem 1rem;
   margin-bottom: 0.5rem;
@@ -110,6 +115,31 @@ h1 { font-size: 2rem; margin: 0 0 1rem; }
   border: 1px solid var(--border);
   border-radius: 999px;
   padding: 0.15rem 0.65rem;
+}
+
+.badge {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  line-height: 1.2;
+  padding: 0.15rem 0.65rem;
+}
+
+.event-item h2 {
+  color: var(--text);
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0;
+}
+
+.event-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
 }
 
 .site-footer {

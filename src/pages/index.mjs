@@ -3,5 +3,6 @@
 // then import it and add it to this array. The tests pick it up automatically.
 import home from "./home.mjs";
 import calendar from "./calendar.mjs";
+import events from "./events.mjs";
 
-export const pages = [home, calendar];
+export const pages = [home, calendar, events];
